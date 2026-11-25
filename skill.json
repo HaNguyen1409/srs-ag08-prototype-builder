@@ -1,0 +1,33 @@
+{
+  "$schema_version": 1,
+  "name": "srs-ag08-prototype-builder",
+  "version": "1.1.0",
+  "node_id": "AG-08",
+  "kind": "agent",
+  "summary": "Agent Node AG-08 (Bước 11 SOP viết SRS): dựng prototype HTML bấm thử được (hoặc nội dung chuyển sang Figma) từ danh mục màn hình AG-07, dữ liệu mẫu giả sát nghiệp vụ, nhãn bản mô phỏng, ghi chú demo, kèm manifest JSON; sửa theo delta giao diện.",
+  "repository": "https://github.com/HaNguyen1409/srs-ag08-prototype-builder",
+  "license": "MIT",
+  "interface": {
+    "contract": "SKILL.md — đầu vào/đầu ra là tài liệu Markdown/JSON mô tả trong skill; không gọi trực tiếp skill khác",
+    "output_artifact": null,
+    "sop_steps": [
+      {
+        "step": "13",
+        "title": "Dựng prototype (áp DESIGN.md của B12a)",
+        "type": "Agent",
+        "receives_from": "B12, B12a; vòng ≥ 2: B17",
+        "sends_to": "B13a"
+      }
+    ]
+  },
+  "upstream": {
+    "srs-ag07-screen-flow-design": "^1.0.0",
+    "srs-agui-ui-design-system": "^1.2.0",
+    "srs-ag09-demo-feedback-triage": "^1.0.0"
+  },
+  "downstream": [
+    "srs-agui-ui-design-system"
+  ],
+  "orchestrates": {},
+  "runtime": null
+}
